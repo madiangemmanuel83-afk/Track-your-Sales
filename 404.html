@@ -1,0 +1,12 @@
+<!doctype html>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sales Tracker</title>
+<script>
+// If a link points to a page that does not exist (for example an email confirmation link),
+// send the visitor to the app and keep the ?query and #token parts of the link.
+var p = location.pathname.split('/');
+var base = (p[1] && !/\.[a-z0-9]+$/i.test(p[1])) ? '/' + p[1] + '/' : '/';
+location.replace(base + location.search + location.hash);
+</script>
+<p style="font-family:sans-serif">Opening the app&hellip; <a href="./">Tap here if nothing happens.</a></p>
